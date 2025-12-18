@@ -1,0 +1,9 @@
+{
+  "name": "Dify2OpenAI GateWay API Doc.",
+  "version": "1.0.0",
+  "title": "Dify2OpenAI GateWay API Doc.",
+  "url": "http://localhost:3098/api",
+  "template": {
+    "showRequiredLabels": true
+  }
+}
